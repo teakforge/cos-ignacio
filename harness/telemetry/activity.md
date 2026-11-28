@@ -8,3 +8,4 @@
 | 2026-11-26 19:26 | heartbeat | agsa, rim, core | Evening close: 3 reuniones de Read AI y 21 correos capturados | sí |
 | 2026-11-27 06:26 | heartbeat | agsa, core | Morning brief | sí |
 | 2026-11-27 19:26 | heartbeat | agsa, core | Evening close: 9 correos capturados, sin reuniones | sí |
+| 2026-11-28 06:26 | heartbeat | core | Morning brief sin novedades | sí |
