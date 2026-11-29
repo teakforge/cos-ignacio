@@ -7,3 +7,4 @@
 | 2026-11-27 | morning-brief | ok |
 | 2026-11-27 | evening-close | ok |
 | 2026-11-28 | morning-brief | ok (sin novedades) |
+| 2026-11-29 | weekly-review | ok |
