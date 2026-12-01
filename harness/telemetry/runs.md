@@ -10,3 +10,5 @@
 | 2026-11-29 | weekly-review | ok |
 | 2026-11-30 | morning-brief | ok |
 | 2026-11-30 | evening-close | ok |
+| 2026-12-01 | morning-brief | ok |
+| 2026-12-01 | monthly-review | ok (prioridades propuestas, sin aprobar) |
