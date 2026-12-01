@@ -18,3 +18,11 @@
   - Verdas (Petteri): los datos de lotes ya están en Iptmin; faltan regímenes, costos y precios. Cuestiona crecimientos atípicos (30 cm de diámetro y 20 m de altura a los 5–6 años en Teca de Oro).
   - Invitación al Americas Mass Timber Challenge (28-ene-2027, virtual).
 - 2026-11-29/30: Paulina revisa el contrato de CHEP Gmelina (asignado por Carlos). Programa de cargas de la semana 49 enviado; con Carlos López activado serían 24–28 cargas, pendiente de su depósito (Sohil).
+- 2026-11-30 (evening close):
+  - **Ve por Más: los estados dictaminados 2025 están vencidos.** Es una obligación contractual y no se solicitó dispensa (correo de alta importancia de Luis E. Martínez, Banca Corporativa). Abraham Rodríguez se disculpó; Deloitte está cerrando sus últimas preguntas. Riesgo de incumplimiento de covenant: conviene pedir una dispensa formal.
+  - Caja: el traspaso del fideicomiso fue de $4.43M (no de $0.8M) y llegó después de las 14:00, así que la venta de dólares se movió al día siguiente.
+  - Logística: +1 m³ de carga objetivo por contenedor en todas las categorías de exportación (Emmanuel, tras su visita a Veracruz). Acuerdos con Tampiqueños (transporte).
+  - BBVA fideicomiso: Paulina envió las respuestas de la Notaría 1 y los proyectos actualizados (Cárdenas y Emiliano Zapata).
+  - CHEP Gmelina: Paulina no pudo abrir el archivo cifrado; Carlos lo pidió sin protección.
+  - Seguridad física de Bengala: recomendaciones fuera del alcance del aserradero (Adín).
+  - RH: la carta de no ajuste anual de ISR 2026 vence el viernes 4-dic.

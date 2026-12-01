@@ -11,3 +11,4 @@
 | 2026-11-28 06:26 | heartbeat | core | Morning brief sin novedades | sí |
 | 2026-11-29 17:26 | heartbeat | core | Weekly review semana 48 + burn rate | sí |
 | 2026-11-30 06:26 | heartbeat | agsa, core | Morning brief | sí |
+| 2026-11-30 19:26 | heartbeat | agsa, aim, core | Evening close: 23 correos; alerta del covenant con Ve por Más | sí |

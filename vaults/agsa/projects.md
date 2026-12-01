@@ -17,3 +17,4 @@
 | WIREX (Polonia): trozas de teca para pruebas de fábrica | Logística de importación | Emmanuel León / Eduardo Sierra | Envío | — | Media |
 | CHEP: Definitive Supply Agreement de Gmelina | En revisión jurídica (Paulina) | Carlos Rojas / Paulina | Contrapropuesta a CHEP | — | Alta |
 | Verdas: modelo de crecimiento y rendimiento (Iptmin) | Datos cargados; faltan regímenes, costos y precios | Víctor Hugo | Responder a Petteri | — | Media |
+| Ve por Más: entrega de dictaminados 2025 (covenant) | **Vencido, sin dispensa** | Abraham Rodríguez / Rodrigo | Dictamen de Deloitte o carta de dispensa | ya | Alta |

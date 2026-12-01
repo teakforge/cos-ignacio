@@ -1,11 +1,8 @@
-# Hoy — lunes 2026-11-30 (morning brief 06:25)
+# Mañana — martes 2026-12-01 (preparado por el evening close)
 ## Top 3
-1. **Consejo (jueves 3-dic):** las secciones vencen hoy por la tarde. Cerrar las tuyas.
-2. **Decisiones pendientes desde el 25-nov** (30 minutos): FAP, visto bueno a Odoo, custodia del patio de Bengala, respuesta a DEG.
-3. **Producción y caja:** activar a Carlos López subiría la producción a 24–28 cargas; está atorado en un depósito pendiente (Sohil). Hoy se transfieren los $0.8M del fideicomiso y se paga el RCV.
-## Agenda (hora de Mérida)
-- 18:00 Seguimiento a transportes (organizas tú; con Canedo)
-## Vence hoy
-- Respuesta de TRG sobre Davis Polk.
-## Avances del fin de semana
-- CHEP Gmelina: Carlos asignó a Paulina para la revisión jurídica del contrato.
+1. **Ve por Más (covenant):** dictaminados 2025 vencidos sin dispensa. Pedirle hoy a Rodrigo/Abraham una carta formal de dispensa con fecha compromiso de Deloitte.
+2. **Consejo del jueves 3:** cerrar y revisar la presentación.
+3. **Decisiones pendientes desde el 25-nov:** FAP, visto bueno a Odoo, patio de Bengala, DEG.
+## Seguimientos
+- AIM: convenio de mediación de la cesión + dación en pago (Addem); preparar el acta de AIM.
+- Viernes 4: carta de no ajuste de ISR.
