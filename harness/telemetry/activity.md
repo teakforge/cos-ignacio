@@ -13,3 +13,4 @@
 | 2026-11-30 06:26 | heartbeat | agsa, core | Morning brief | sí |
 | 2026-11-30 19:26 | heartbeat | agsa, aim, core | Evening close: 23 correos; alerta del covenant con Ve por Más | sí |
 | 2026-12-01 06:26 | heartbeat | agsa, core | Morning brief + monthly review | sí |
+- 2026-12-07 06:25 morning brief (AGSA, RIM lectura)
