@@ -19,3 +19,4 @@
 - 2026-12-08 19:25 evening close (AGSA, AIM resumen)
 - 2026-12-09 06:25 morning brief (AGSA, RIM)
 - 2026-12-09 19:25 evening close (AGSA, RIM)
+- 2026-12-10 06:25 morning brief (AGSA, RIM)
