@@ -26,3 +26,4 @@
   - CHEP Gmelina: Paulina no pudo abrir el archivo cifrado; Carlos lo pidió sin protección.
   - Seguridad física de Bengala: recomendaciones fuera del alcance del aserradero (Adín).
   - RH: la carta de no ajuste anual de ISR 2026 vence el viernes 4-dic.
+- 2026-12-16 | creado tema liquidez-2027

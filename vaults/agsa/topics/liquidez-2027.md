@@ -1,0 +1,9 @@
+# Liquidez y presupuesto 2027
+
+## Vigente
+- Brecha presupuestal 2027: US$5M · al 2026-12-15 · reunión "Alternativas de Liquidez" 2026-12-15
+- Palanca principal: venta de terrenos/activos forestales para complementar plan Malinche · al 2026-12-15 · misma reunión
+- Alternativa C (diferir principal mar–sep): margen ~US$300k · al 2026-12-11 · brief 2026-12-11
+
+## Historial
+- 2026-12-15 — sesión Presupuesto 2027 23:40: brecha de caja y venta de activos (Read AI)
