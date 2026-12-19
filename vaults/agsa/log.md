@@ -29,3 +29,4 @@
 - 2026-12-16 | creado tema liquidez-2027
 - 2026-12-16 | cierre; liquidez-2027 actualizado
 - 2026-12-17 | cierre; BlueEarth 18-dic; CHEP pricing Bengala
+- 2026-12-18 | cierre; caja 87k; FIRA visita 14-15 ene
